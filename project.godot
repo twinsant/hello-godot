@@ -24,6 +24,7 @@ window/size/window_width_override=760
 window/size/window_height_override=760
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
+window/size/mode.web=0
 
 [physics]
 

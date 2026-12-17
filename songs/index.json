@@ -1,0 +1,44 @@
+[
+  {
+    "id": "elise",
+    "title": "献给爱丽丝",
+    "artist": "贝多芬",
+    "accent": "#ffa05f",
+    "size": 2459028
+  },
+  {
+    "id": "road",
+    "title": "平凡之路",
+    "artist": "朴树",
+    "accent": "#cf85ff",
+    "size": 4310299
+  },
+  {
+    "id": "sky",
+    "title": "天空之城",
+    "artist": "久石让",
+    "accent": "#78ceff",
+    "size": 2898173
+  },
+  {
+    "id": "ruyuan",
+    "title": "如愿",
+    "artist": "王菲",
+    "accent": "#ff8fa5",
+    "size": 4041875
+  },
+  {
+    "id": "hotel",
+    "title": "加州旅馆",
+    "artist": "老鹰乐队",
+    "accent": "#9fe870",
+    "size": 5818841
+  },
+  {
+    "id": "renshijian",
+    "title": "人世间",
+    "artist": "雷佳",
+    "accent": "#ff6e63",
+    "size": 3390259
+  }
+]
